@@ -1,0 +1,52 @@
+/* --- CUSTOM CSS UNTUK SLIDER --- */
+
+/* Hero Image Fade Slider */
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1.5s ease-in-out;
+}
+.hero-slide.active {
+  opacity: 1;
+}
+
+/* Gallery Track & Slide */
+.gallery-track {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  width: 100%;
+}
+.gallery-slide {
+  width: 100%;
+  flex-shrink: 0;
+}
+
+/* Gallery Navigation Buttons */
+.gallery-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(255, 255, 255, 0.9);
+  color: #123456;
+  border: 1px solid #ccc;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  transition: background-color 0.3s;
+}
+.gallery-btn:hover {
+  background-color: #f1f1f1;
+}
+.gallery-btn-prev { left: 10px; }
+.gallery-btn-next { right: 10px; }

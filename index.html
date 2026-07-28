@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Primary Meta Tags -->
+    <title>Desa Panamping - Potensi Agrowisata & Pertanian Kabupaten Serang</title>
+    <meta name="title" content="Desa Panamping - Potensi Agrowisata & Pertanian Kabupaten Serang" />
+    <meta name="description" content="Website resmi Desa Panamping, Kecamatan Bandung, Kabupaten Serang, Banten. Temukan informasi profil desa, produk unggulan ikan segar dan mentimun, serta galeri kegiatan masyarakat." />
+    <meta name="keywords" content="Desa Panamping, Panamping Serang, Kecamatan Bandung Serang, Desa Penghasil Timun, Banten, Profil Desa Panamping, Wisata Serang, KKM 15 Untirta" />
+    <meta name="author" content="Pemerintah Desa Panamping & Kelompok KKM 15 Untirta" />
+    <meta name="robots" content="index, follow" />
+    <meta name="language" content="id" />
+
+    <!-- Canonical URL (Mencegah duplikasi konten di Search Engine) -->
+    <link rel="canonical" href="https://desa-panamping.netlify.app/" />
+
+    <!-- Open Graph / Facebook / WhatsApp -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://desa-panamping.netlify.app/" />
+    <meta property="og:title" content="Desa Panamping - Kabupaten Serang" />
+    <meta property="og:description" content="Jelajahi potensi Desa Panamping, penghasil timun dan ikan air tawar di Kabupaten Serang, Banten. Terbuka untuk masyarakat yang ingin belajar." />
+    <!-- Pastikan link gambar di bawah valid agar saat di-share muncul thumbnail -->
+    <meta property="og:image" content="https://desa-panamping.netlify.app/dist/img/foto_desa1.jpg" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://desa-panamping.netlify.app/" />
+    <meta property="twitter:title" content="Desa Panamping - Kabupaten Serang" />
+    <meta property="twitter:description" content="Jelajahi potensi Desa Panamping, penghasil timun dan ikan air tawar di Kabupaten Serang, Banten." />
+    <meta property="twitter:image" content="https://desa-panamping.netlify.app/dist/img/foto_desa1.jpg" />
+
+    <!-- Schema Markup / JSON-LD (Memberitahu Google bahwa ini adalah entitas organisasi/pemerintah) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "GovernmentOrganization",
+      "name": "Pemerintah Desa Panamping",
+      "url": "https://desa-panamping.netlify.app/",
+      "description": "Desa Panamping merupakan desa penghasil timun dan ikan air tawar di Kecamatan Bandung, Kabupaten Serang, Provinsi Banten.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Desa Panamping, Kec. Bandung",
+        "addressLocality": "Kabupaten Serang",
+        "addressRegion": "Banten",
+        "postalCode": "42176",
+        "addressCountry": "ID"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+62-812-3456-789",
+        "email": "desapanamping@gmail.com",
+        "contactType": "Customer Support"
+      }
+    }
+    </script>
+
+    <!-- CSS Links -->
+    <link href="./src/output.css" rel="stylesheet" />
+    <link href="./src/style.css" rel="stylesheet" />
+  </head>
+  </head>
+  <body>
+    <!-- NAVBAR  -->
+    <header class="bg-[linear-gradient(135deg,#6495ED,#123456)] absolute top-0 left-0 w-full flex items-center z-50">
+      <div class="container mx-auto px-4">
+        <div class="flex items-center justify-between relative">
+          <div class="px-4">
+            <a href="#home" class="font-bold text-lg block py-6 text-white">Desa Panamping</a>
+          </div>
+          <div class="flex items-center px-4">
+            <button id="hamburger" name="hamburger" type="button" class="block absolute right-4 lg:hidden">
+              <span class="hamburger-line transition duration-300 ease-in-out origin-top-left"></span>
+              <span class="hamburger-line transition duration-300 ease-in-out"></span>
+              <span class="hamburger-line transition duration-300 ease-in-out origin-bottom-left"></span>
+            </button>
+
+            <nav
+              id="nav-menu"
+              class="absolute right-4 top-full hidden w-full max-w-[250px] rounded-lg bg-white py-5 shadow-lg dark:bg-dark dark:shadow-slate-500 lg:static lg:block lg:max-w-full lg:rounded-none lg:bg-transparent lg:shadow-none lg:dark:bg-transparent"
+            >
+              <ul class="block lg:flex">
+                <li class="group">
+                  <a href="#hero" class="mx-8 flex py-2 text-base text-slate-800 group-hover:text-blue-500 lg:text-white lg:group-hover:text-amber-50">Beranda</a>
+                </li>
+                <li class="group">
+                  <a href="#about" class="mx-8 flex py-2 text-base text-slate-800 group-hover:text-blue-500 lg:text-white lg:group-hover:text-amber-50">Tentang Desa</a>
+                </li>
+                <li class="group">
+                  <a href="#product" class="mx-8 flex py-2 text-base text-slate-800 group-hover:text-blue-500 lg:text-white lg:group-hover:text-amber-50">Produk Desa</a>
+                </li>
+                <li class="group">
+                  <a href="#gallery" class="mx-8 flex py-2 text-base text-slate-800 group-hover:text-blue-500 lg:text-white lg:group-hover:text-amber-50">Galeri</a>
+                </li>
+                <li class="group">
+                  <a href="#contact" class="mx-8 flex py-2 text-base text-slate-800 group-hover:text-blue-500 lg:text-white lg:group-hover:text-amber-50">Kontak</a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- NAVBAR END -->
+
+    <main>
+      <!-- HERO SECTION START (REVISI SLIDER) -->
+      <section id="hero" class="relative min-h-screen pt-36 pb-24 flex items-center">
+        <!-- Container Gambar Slider -->
+        <div class="absolute inset-0 z-0 bg-[#123456]">
+          <img src="dist/img/foto_desa1.jpeg" class="hero-slide active" alt="View Desa 1" />
+          <img src="dist/img/foto_desa2.jpeg" class="hero-slide" alt="View Desa 2" />
+          <img src="dist/img/foto_desa3.jpeg" class="hero-slide" alt="View Desa 3" />
+          <!-- Layer gelap agar text putih tetap sangat terbaca -->
+          <div class="absolute inset-0 bg-black/60"></div>
+        </div>
+
+        <div class="container relative z-10 mx-auto py-12 px-6 lg:px-8">
+          <div class="flex flex-wrap">
+            <div class="w-full self-center px-4">
+              <h2 class="mb-2 text-base font-medium text-white sm:text-xl lg:text-2xl">6°14'1.21”S 106°19'55.38”E - KABUPATEN SERANG</h2>
+              <h1 class="text-4xl font-bold text-amber-50 sm:text-5xl lg:text-7xl">Potensi Lokal</h1>
+              <h1 class="mb-2 text-4xl font-bold text-amber-50 sm:text-5xl lg:text-7xl">Peluang Global</h1>
+              <p class="mt-5 max-w-xl text-base text-white sm:text-xl lg:text-2xl">Desa penghasil timun dan ikan air tawar di Kecamatan Bandung, Kabupaten Serang, dirawat oleh warganya, terbuka untuk masyarakat yang ingin belajar.</p>
+              <div class="mt-8 flex flex-wrap gap-4">
+                <a href="#about" class="rounded-full border border-white bg-white px-8 py-3 font-semibold text-secondary"> Jelajahi Desa </a>
+                <a href="#contact" class="rounded-full border border-white px-8 py-3 font-semibold text-white transition hover:bg-white/20"> Hubungi Kami </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- HERO SECTION END -->
+
+      <!-- ABOUT SECTION START -->
+      <section id="about" class="min-h-screen bg-white pt-36 pb-24">
+        <div class="container mx-auto px-4">
+          <h1 class="mb-4 text-center text-4xl font-semibold text-primary sm:text-5xl lg:text-6xl">Tentang Desa</h1>
+          <div>
+            <div class="flex flex-col lg:flex-row gap-12">
+              <!-- Maps -->
+              <div class="w-full lg:w-2/5">
+                <div class="rounded-3xl overflow-hidden shadow-xl">
+                  <!-- src iframe gw ganti pake format query ke Balai Desa Panamping -->
+                  <iframe
+                    src="https://maps.google.com/maps?q=Balai+Desa+Panamping,+Kec.+Bandung,+Kabupaten+Serang,+Banten&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                    width="100%"
+                    height="450"
+                    style="border: 0"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                  ></iframe>
+                </div>
+              </div>
+              <!-- Maps -->
+
+              <!-- Description -->
+              <div class="w-full lg:w-3/5">
+                <!-- Tagline -->
+                <h3 class="mt-3 text-4xl font-bold leading-tight text-secondary">Desa Asri, Masyarakat Mandiri.</h3>
+
+                <!-- Demografi -->
+                <div class="my-8 border-y border-slate-200 py-6 grid grid-cols-3 gap-4">
+                  <div>
+                    <h4 class="text-2xl font-semibold text-primary sm:text-3xl lg:text-4xl">477<span class="text-base font-medium sm:text-lg lg:text-xl"> Ha</span></h4>
+                    <p class="mt-2 text-sm text-slate-500 sm:text-base">Luas Wilayah</p>
+                  </div>
+                  <div>
+                    <h4 class="text-2xl font-semibold text-primary sm:text-3xl lg:text-4xl">3.000<span class="text-base font-medium sm:text-lg lg:text-xl"> Jiwa</span></h4>
+                    <p class="mt-2 text-sm text-slate-500 sm:text-base">Jumlah Penduduk</p>
+                  </div>
+                  <div>
+                    <h4 class="text-2xl font-semibold text-primary sm:text-3xl lg:text-4xl">1.131<span class="text-base font-medium sm:text-lg lg:text-xl"> KK</span></h4>
+                    <p class="mt-2 text-sm text-slate-500 sm:text-base">Jumlah Keluarga</p>
+                  </div>
+                </div>
+
+                <!-- Deskripsi -->
+                <p class="text-justify leading-8 text-primary">
+                  Desa Panamping merupakan salah satu desa di Kecamatan Bandung, Kabupaten Serang, yang memiliki luas wilayah sekitar
+                  <strong>477 hektare</strong>. Desa ini merupakan hasil pemekaran dari Desa Mander pada tahun 1984 dan berbatasan dengan Desa Nambo Udik di utara, Desa Pasir Limus di selatan, Desa Cikande dan Desa Junti di timur, serta Desa Mander di barat.
+                </p>
+                <p class="mt-6 text-justify leading-8 text-primary">
+                  Berada pada ketinggian sekitar 33 meter di atas permukaan laut, wilayah Desa Panamping didominasi oleh dataran rendah dengan pemanfaatan lahan untuk permukiman, pertanian, dan perkebunan. Lokasinya yang strategis, sekitar 36 km dari Ibu Kota Provinsi Banten, serta didukung oleh potensi sumber daya yang dimiliki, menjadikan Desa Panamping terus berkembang dalam upaya meningkatkan kesejahteraan masyarakatnya.
+                </p>
+              </div>
+            </div>
+
+            <!-- Visi Misi -->
+            <div class="mt-20 grid grid-cols-1 gap-10 lg:grid-cols-2">
+              <div class="rounded-2xl bg-slate-50 p-8">
+                <h3 class="mb-4 text-center text-2xl font-bold text-primary">Visi Desa</h3>
+                <p class="text-center italic leading-8 text-primary">
+                  "Mewujudkan Pemerintahan Desa Panamping yang lebih baik dan berkualitas dalam memberikan pelayanan serta pembinaan kepada masyarakat, menuju desa yang aman, tenteram, maju, makmur, dan berkeadilan."
+                </p>
+              </div>
+              <div class="rounded-2xl bg-slate-50 p-8">
+                <h3 class="mb-4 text-center text-2xl font-bold text-primary">Misi Desa</h3>
+                <ol class="list-decimal space-y-2 pl-5 leading-8 text-slate-600">
+                  <li>Melanjutkan pembangunan sarana dan prasarana umum secara berkesinambungan.</li>
+                  <li>Mendorong partisipasi dan semangat gotong royong masyarakat dalam pembangunan desa.</li>
+                  <li>Mengembangkan dan memberdayakan potensi masyarakat, khususnya sumber daya manusia.</li>
+                  <li>Mewujudkan kehidupan masyarakat yang aman, tertib, rukun, dan menjunjung tinggi kebersamaan.</li>
+                  <li>Mendorong terwujudnya masyarakat yang sehat melalui program Desa Siaga.</li>
+                  <li>Mewujudkan pemerintahan desa yang transparan, akuntabel, serta memberikan pelayanan yang cepat, tepat, dan benar.</li>
+                </ol>
+              </div>
+            </div>
+
+            <!-- Jejak Kepemimpinan -->
+            <div class="mt-24">
+              <h3 class="mb-14 text-center text-3xl font-bold text-primary">Jejak Kepemimpinan Desa</h3>
+              <div class="relative mx-auto max-w-3xl">
+                <!-- Garis tengah -->
+                <div class="absolute left-1/2 top-0 h-full w-0.5 -translate-x-1/2 bg-secondary"></div>
+                <div class="relative space-y-10">
+                  <div class="relative flex items-center">
+                    <div class="w-1/2 pr-8 text-right"><h4 class="text-xl font-bold text-secondary">Moh. Isa</h4><p class="text-primary">1990 – 1998</p></div>
+                    <div class="w-1/2"></div>
+                    <span class="absolute left-1/2 top-1/2 z-10 h-4 w-4 -translate-x-1/2 -translate-y-1/2 rounded-full border-4 border-white bg-secondary shadow"></span>
+                  </div>
+                  <div class="relative flex items-center">
+                    <div class="w-1/2"></div>
+                    <div class="w-1/2 pl-8"><h4 class="text-xl font-bold text-secondary">Nursalim</h4><p class="text-primary">1998 – 2003</p></div>
+                    <span class="absolute left-1/2 top-1/2 z-10 h-4 w-4 -translate-x-1/2 -translate-y-1/2 rounded-full border-4 border-white bg-secondary shadow"></span>
+                  </div>
+                  <div class="relative flex items-center">
+                    <div class="w-1/2 pr-8 text-right"><h4 class="text-xl font-bold text-secondary">Kasari</h4><p class="text-primary">2003 – 2008</p></div>
+                    <div class="w-1/2"></div>
+                    <span class="absolute left-1/2 top-1/2 z-10 h-4 w-4 -translate-x-1/2 -translate-y-1/2 rounded-full border-4 border-white bg-secondary shadow"></span>
+                  </div>
+                  <div class="relative flex items-center">
+                    <div class="w-1/2"></div>
+                    <div class="w-1/2 pl-8"><h4 class="text-xl font-bold text-secondary">Japi</h4><p class="text-primary">2008 – 2013</p></div>
+                    <span class="absolute left-1/2 top-1/2 z-10 h-4 w-4 -translate-x-1/2 -translate-y-1/2 rounded-full border-4 border-white bg-secondary shadow"></span>
+                  </div>
+                  <div class="relative flex items-center">
+                    <div class="w-1/2 pr-8 text-right"><h4 class="text-xl font-bold text-secondary">Iskandar</h4><p class="text-primary">2014 – 2019</p></div>
+                    <div class="w-1/2"></div>
+                    <span class="absolute left-1/2 top-1/2 z-10 h-4 w-4 -translate-x-1/2 -translate-y-1/2 rounded-full border-4 border-white bg-secondary shadow"></span>
+                  </div>
+                  <div class="relative flex items-center">
+                    <div class="w-1/2"></div>
+                    <div class="w-1/2 pl-8"><h4 class="text-xl font-bold text-secondary">Iskandar</h4><p class="text-primary">2020 – Sekarang</p></div>
+                    <span class="absolute left-1/2 top-1/2 z-10 h-4 w-4 -translate-x-1/2 -translate-y-1/2 rounded-full border-4 border-white bg-secondary shadow"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Struktur Kepengurusan (REVISI NAMA FILE) -->
+            <div class="mt-24">
+              <h3 class="mb-3 text-center text-3xl font-bold text-primary">Struktur Kepengurusan Desa</h3>
+              <p class="mb-8 text-center text-sm text-secondary">Geser untuk melihat seluruh perangkat desa &rarr;</p>
+
+              <div class="scrollbar-thin -mx-4 flex snap-x snap-mandatory gap-6 overflow-x-auto px-4 pb-4">
+                <div class="group relative h-72 w-56 flex-shrink-0 snap-start overflow-hidden rounded-2xl bg-[linear-gradient(135deg,#6495ED,#123456)] shadow-lg sm:w-64">
+                  <img src="dist/img/Iskandar.jpg" alt="Foto Kepala Desa" class="h-full w-full object-cover opacity-90" />
+                  <div class="absolute inset-x-0 bottom-0 bg-black/60 px-4 py-3">
+                    <p class="font-bold text-white">Iskandar</p>
+                    <p class="text-sm text-slate-200">Kepala Desa</p>
+                  </div>
+                </div>
+                <div class="group relative h-72 w-56 flex-shrink-0 snap-start overflow-hidden rounded-2xl bg-[linear-gradient(135deg,#6495ED,#123456)] shadow-lg sm:w-64">
+                  <img src="dist/img/Mochamad_Haerudin.jpg" alt="Foto Sekretaris Desa" class="h-full w-full object-cover opacity-90" />
+                  <div class="absolute inset-x-0 bottom-0 bg-black/60 px-4 py-3">
+                    <p class="font-bold text-white">Mochamad Haerudin</p>
+                    <p class="text-sm text-slate-200">Sekretaris Desa</p>
+                  </div>
+                </div>
+                <div class="group relative h-72 w-56 flex-shrink-0 snap-start overflow-hidden rounded-2xl bg-[linear-gradient(135deg,#6495ED,#123456)] shadow-lg sm:w-64">
+                  <img src="dist/img/Nursuhada_Unnasa.jpg" alt="Foto Kasi Pemerintahan" class="h-full w-full object-cover opacity-90" />
+                  <div class="absolute inset-x-0 bottom-0 bg-black/60 px-4 py-3">
+                    <p class="font-bold text-white">Nursuhada Unnasa</p>
+                    <p class="text-sm text-slate-200">Kasi Pemerintahan</p>
+                  </div>
+                </div>
+                <div class="group relative h-72 w-56 flex-shrink-0 snap-start overflow-hidden rounded-2xl bg-[linear-gradient(135deg,#6495ED,#123456)] shadow-lg sm:w-64">
+                  <img src="dist/img/Siti_Marlina.jpg" alt="Foto Kasi Kesejahteraan" class="h-full w-full object-cover opacity-90" />
+                  <div class="absolute inset-x-0 bottom-0 bg-black/60 px-4 py-3">
+                    <p class="font-bold text-white">Siti Marlina</p>
+                    <p class="text-sm text-slate-200">Kasi Kesejahteraan</p>
+                  </div>
+                </div>
+                <div class="group relative h-72 w-56 flex-shrink-0 snap-start overflow-hidden rounded-2xl bg-[linear-gradient(135deg,#6495ED,#123456)] shadow-lg sm:w-64">
+                  <img src="dist/img/Yayan_Sopian.jpg" alt="Foto Kasi Pelayanan" class="h-full w-full object-cover opacity-90" />
+                  <div class="absolute inset-x-0 bottom-0 bg-black/60 px-4 py-3">
+                    <p class="font-bold text-white">Yayan Sopian</p>
+                    <p class="text-sm text-slate-200">Kasi Pelayanan</p>
+                  </div>
+                </div>
+                <div class="group relative h-72 w-56 flex-shrink-0 snap-start overflow-hidden rounded-2xl bg-[linear-gradient(135deg,#6495ED,#123456)] shadow-lg sm:w-64">
+                  <img src="dist/img/Dede_Supriadi.jpg" alt="Foto Kaur Keuangan" class="h-full w-full object-cover opacity-90" />
+                  <div class="absolute inset-x-0 bottom-0 bg-black/60 px-4 py-3">
+                    <p class="font-bold text-white">Dede Supriadi</p>
+                    <p class="text-sm text-slate-200">Kaur Keuangan</p>
+                  </div>
+                </div>
+                <div class="group relative h-72 w-56 flex-shrink-0 snap-start overflow-hidden rounded-2xl bg-[linear-gradient(135deg,#6495ED,#123456)] shadow-lg sm:w-64">
+                  <img src="dist/img/Ahmad_Fauzi.jpg" alt="Foto Kaur Umum dan Perencanaan" class="h-full w-full object-cover opacity-90" />
+                  <div class="absolute inset-x-0 bottom-0 bg-black/60 px-4 py-3">
+                    <p class="font-bold text-white">Ahmad Fauzi</p>
+                    <p class="text-sm text-slate-200">Kaur Umum & Perencanaan</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Struktur Kepengurusan END -->
+          </div>
+        </div>
+      </section>
+      <!-- ABOUT SECTION END -->
+
+      <!-- PRODUCT SECTION START -->
+      <section id="product" class="min-h-screen pt-36 pb-24 bg-[linear-gradient(135deg,#6495ED,#123456)]">
+        <div class="container mx-auto px-4">
+          <h1 class="mb-14 text-center text-4xl font-semibold text-white sm:text-5xl lg:text-6xl">Produk Desa</h1>
+
+          <div class="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:mx-auto lg:max-w-4xl">
+            <button type="button" class="product-card group relative h-72 overflow-hidden rounded-3xl shadow-xl focus:outline-none focus-visible:ring-4 focus-visible:ring-white" data-product="ikan">
+              <img src="dist/img/product-ikan.jpg" alt="Ikan segar hasil budidaya Desa Panamping" class="h-full w-full object-cover transition duration-500 group-hover:scale-110" />
+              <div class="absolute inset-0 bg-black/40 transition duration-300 group-hover:bg-black/50"></div>
+              <p class="absolute bottom-6 left-0 w-full text-center text-2xl font-bold text-white">Ikan Segar</p>
+            </button>
+            <button type="button" class="product-card group relative h-72 overflow-hidden rounded-3xl shadow-xl focus:outline-none focus-visible:ring-4 focus-visible:ring-white" data-product="mentimun">
+              <img src="dist/img/product-timun.jpg" alt="Mentimun hasil pertanian Desa Panamping" class="h-full w-full object-cover transition duration-500 group-hover:scale-110" />
+              <div class="absolute inset-0 bg-black/40 transition duration-300 group-hover:bg-black/50"></div>
+              <p class="absolute bottom-6 left-0 w-full text-center text-2xl font-bold text-white">Mentimun</p>
+            </button>
+          </div>
+        </div>
+
+        <div id="product-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 px-4">
+          <div class="relative w-full max-w-2xl overflow-hidden rounded-3xl bg-white shadow-2xl">
+            <button id="product-modal-close" type="button" class="absolute right-4 top-4 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-white text-slate-500 shadow hover:text-slate-800">&times;</button>
+            <div class="flex flex-col sm:flex-row">
+              <img id="product-modal-image" src="" alt="" class="h-56 w-full object-cover sm:h-auto sm:w-2/5" />
+              <div class="w-full p-8 sm:w-3/5">
+                <h3 id="product-modal-title" class="mb-4 text-2xl font-bold text-slate-800"></h3>
+                <p id="product-modal-desc" class="mb-6 leading-7 text-slate-600"></p>
+                <a id="product-modal-order" href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-full bg-green-500 px-6 py-3 font-semibold text-white transition hover:bg-green-600"> Pesan Sekarang </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- PRODUCT SECTION END -->
+
+      <!-- GALLERY SECTION START (REVISI SLIDER) -->
+      <section id="gallery" class="min-h-screen pt-36 pb-24 bg-white">
+        <div class="container mx-auto px-4">
+          <h1 class="mb-14 text-center text-4xl font-semibold text-primary sm:text-5xl lg:text-6xl">Galeri</h1>
+
+          <div class="relative overflow-hidden rounded-2xl pb-4 px-2" id="gallery-slider">
+            <!-- Tempat Frame berjalan (Track) -->
+            <div class="gallery-track" id="gallery-track">
+              
+              <!-- SLIDE 1 (4 Foto Awal) -->
+              <div class="gallery-slide grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-2 px-2">
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg">
+                  <img src="dist/img/musyawarah-desa.jpeg" alt="musyawarah-desa" class="h-72 w-full object-cover transition duration-500 group-hover:scale-105" />
+                  <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent px-4 py-3">
+                    <p class="text-sm text-white">Musyawarah Desa</p>
+                  </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg">
+                  <img src="dist/img/pengajian-bulanan.jpeg" alt="Pengajian Bulanan" class="h-72 w-full object-cover transition duration-500 group-hover:scale-105" />
+                  <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent px-4 py-3">
+                    <p class="text-sm text-white">Pengajian Bulanan</p>
+                  </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg">
+                  <img src="dist/img/pengecekan-kondisi.jpeg" alt="Pengecekan Kondisi Pembangunan Fasilitas" class="h-72 w-full object-cover transition duration-500 group-hover:scale-105" />
+                  <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent px-4 py-3">
+                    <p class="text-sm text-white">Pengecekan Kondisi Pembangunan Fasilitas</p>
+                  </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg">
+                  <img src="dist/img/rapat-pkk.jpeg" alt="Rapat PKK" class="h-72 w-full object-cover transition duration-500 group-hover:scale-105" />
+                  <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent px-4 py-3">
+                    <p class="text-sm text-white">Rapat PKK</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SLIDE 2 (4 Foto Baru) -->
+              <div class="gallery-slide grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-2 px-2">
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg">
+                  <img src="dist/img/penyambutan-kkm.jpg" alt="Penyambutan Mahasiswa Kelompok KKM Reguler 15" class="h-72 w-full object-cover transition duration-500 group-hover:scale-105" />
+                  <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent px-4 py-3">
+                    <p class="text-sm text-white">Penyambutan Mahasiswa Kelompok KKM Reguler 15 Desa Panamping 2026</p>
+                  </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg">
+                  <img src="dist/img/BUMDES-sekar-Biru.jpeg" alt="BUMDES Sekar Biru" class="h-72 w-full object-cover transition duration-500 group-hover:scale-105" />
+                  <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent px-4 py-3">
+                    <p class="text-sm text-white">BUMDES Sekar Biru</p>
+                  </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg">
+                  <img src="dist/img/sosialisasi-ecofarm.jpg" alt="Sosialisasi Eco-Farm KKM 15" class="h-72 w-full object-cover transition duration-500 group-hover:scale-105" />
+                  <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent px-4 py-3">
+                    <p class="text-sm text-white">Sosialisasi Eco-Farm KKM 15</p>
+                  </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg">
+                  <img src="dist/img/sosialisasi-agrofish.jpg" alt="Sosialisasi Agro-Fish KKM 15" class="h-72 w-full object-cover transition duration-500 group-hover:scale-105" />
+                  <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent px-4 py-3">
+                    <p class="text-sm text-white">Sosialisasi Agro-Fish KKM 15</p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Tombol Navigasi Gallery -->
+            <button id="prev-gallery" class="gallery-btn gallery-btn-prev" aria-label="Previous Slide">&#10094;</button>
+            <button id="next-gallery" class="gallery-btn gallery-btn-next" aria-label="Next Slide">&#10095;</button>
+          </div>
+
+        </div>
+      </section>
+      <!-- GALLERY SECTION END -->
+
+      <!-- CONTACT SECTION START -->
+      <section id="contact" class="min-h-screen pt-36 pb-24 bg-[linear-gradient(135deg,#6495ED,#123456)]">
+        <div class="container mx-auto px-4">
+          <h1 class="mb-14 text-center text-4xl font-semibold text-white sm:text-5xl lg:text-6xl">Kontak</h1>
+
+          <div class="mx-auto grid max-w-4xl grid-cols-1 gap-12 lg:grid-cols-2">
+            <!-- Info Kontak -->
+            <div class="text-white">
+              <h3 class="mb-4 text-3xl font-bold">Ingin berkunjung atau bekerjasama?</h3>
+              <p class="mb-8 leading-7 text-slate-100">Kirimkan pesan pada kami, atau hubungi langsung kantor desa melalui kontak di bawah ini.</p>
+
+              <div class="space-y-5">
+                <div>
+                  <p class="text-sm uppercase tracking-wide text-slate-200">Alamat</p>
+                  <p class="text-lg">Panamping, Kec. Bandung, Kabupaten Serang, Banten 42176</p>
+                </div>
+                <div>
+                  <p class="text-sm uppercase tracking-wide text-slate-200">Telepon / WhatsApp</p>
+                  <p class="text-lg">0812-3456-789</p>
+                </div>
+                <div>
+                  <p class="text-sm uppercase tracking-wide text-slate-200">Email</p>
+                  <p class="text-lg">desapanamping@gmail.com</p>
+                </div>
+              </div>
+
+              <a
+                href="https://drive.google.com/drive/folders/1zUy_Gxkp4zUfFBTc2YXzqOxTZsL9b3p6?usp=drive_link"
+                target="_blank"
+                rel="noopener"
+                class="mt-8 inline-flex items-center gap-2 rounded-full border border-white px-6 py-3 font-semibold text-white transition hover:bg-white hover:text-blue-600"
+              >
+                Surat - Surat
+              </a>
+            </div>
+
+            <!-- Form -->
+            <form id="contact-form" class="space-y-5 rounded-3xl bg-white p-8 shadow-xl">
+              <div>
+                <label for="nama" class="mb-1 block text-sm font-semibold text-slate-700">Nama</label>
+                <input
+                  id="nama"
+                  name="nama"
+                  type="text"
+                  required
+                  placeholder="Nama Lengkap"
+                  class="w-full rounded-lg border border-slate-300 px-4 py-2.5 text-slate-800 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-200"
+                />
+              </div>
+
+              <div>
+                <label for="email" class="mb-1 block text-sm font-semibold text-slate-700">Email</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  required
+                  placeholder="nama@email.com"
+                  class="w-full rounded-lg border border-slate-300 px-4 py-2.5 text-slate-800 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-200"
+                />
+              </div>
+
+              <div>
+                <label for="pesan" class="mb-1 block text-sm font-semibold text-slate-700">Pesan</label>
+                <textarea
+                  id="pesan"
+                  name="pesan"
+                  rows="4"
+                  required
+                  placeholder="Tulis pesan Anda..."
+                  class="w-full rounded-lg border border-slate-300 px-4 py-2.5 text-slate-800 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-200"
+                ></textarea>
+              </div>
+
+              <button type="submit" class="w-full rounded-full bg-[linear-gradient(135deg,#6495ED,#123456)] px-6 py-3 font-semibold text-white transition hover:opacity-90">Kirim Pesan</button>
+
+              <p id="contact-form-status" class="hidden text-center text-sm font-medium text-green-600">Pesan berhasil dikirim. Terima kasih!</p>
+            </form>
+          </div>
+        </div>
+      </section>
+      <!-- CONTACT SECTION END -->
+    </main>
+
+    <footer>
+      <!-- FOOTER SECTION START (REVISI SOSMED) -->
+      <div class="bg-[#123456] py-16 text-slate-300">
+        <div class="container mx-auto px-4">
+          <div class="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
+            <!-- Kolom 1 -->
+            <div>
+              <p class="mb-3 text-lg font-bold text-white">Panamping</p>
+              <p class="leading-7">Desa penghasil timun dan ikan air tawar di Kecamatan Bandung, Kabupaten Serang, dirawat oleh warganya, terbuka untuk masyarakat yang ingin belajar.</p>
+            </div>
+            <!-- Kolom 2 -->
+            <div>
+              <p class="mb-3 text-lg font-bold text-white">Jelajahi</p>
+              <ul class="space-y-2">
+                <li><a href="#about" class="hover:text-white transition">Tentang Desa</a></li>
+                <li><a href="#product" class="hover:text-white transition">Produk Unggulan</a></li>
+                <li><a href="#gallery" class="hover:text-white transition">Galeri</a></li>
+              </ul>
+            </div>
+            <!-- Kolom 3 -->
+            <div>
+              <p class="mb-3 text-lg font-bold text-white">Kontak</p>
+              <ul class="space-y-2">
+                <li>0812-3456-789</li>
+                <li>desapanamping@gmail.com</li>
+              </ul>
+            </div>
+            <!-- Kolom 4 (Sosial Media YouTube) -->
+            <div>
+              <p class="mb-3 text-lg font-bold text-white">Sosial Media</p>
+              <ul class="space-y-2">
+                <li>
+                  <a href="https://www.youtube.com/@DesaPanamping" target="_blank" rel="noopener noreferrer" class="hover:text-white flex items-center gap-2 transition group">
+                    <!-- Ubah ukuran (w-4 h-4) dan set warna fill menjadi putih (fill-white) -->
+                    <svg class="w-4 h-4 fill-white transition group-hover:scale-110" viewBox="0 0 24 24">
+                      <path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/>
+                    </svg>
+                    YouTube
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="mt-12 border-t border-white/10 pt-6 text-center text-sm">
+            <p>&copy; 2026 Kelompok KKM 15 Universitas Sultan Ageng Tirtayasa</p>
+          </div>
+        </div>
+      </div>
+      <!-- FOOTER SECTION END -->
+    </footer>
+    <script src="dist/js/script.js"></script>
+  </body>
+</html>
